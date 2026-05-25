@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Set-Location \"c:\\\\Users\\\\DELL\\\\OneDrive - Colegio Bolivar\\\\Documents\\\\Colegio Bolivar\\\\Kiosko\\\\Proyecto Final AR - kiosko 2026 - mayo 23\\\\AR-Kiosko\"; \\(Get-ChildItem -File\\).Name)"
+    ]
+  }
+}
